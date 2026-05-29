@@ -12,16 +12,7 @@ export default function Home() {
             Matthew Slater
           </h1>
           <p className="mb-12 text-lg text-gray-500 dark:text-gray-400 leading-relaxed">
-            GTM at{" "}
-            <a
-              href="https://tempo.xyz"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-gray-900 dark:text-white transition-opacity duration-200 hover:opacity-70"
-            >
-              Tempo
-            </a>
-            .
+            Loading ...
           </p>
           <div id="contact">
             <SocialLinks />

@@ -12,7 +12,7 @@ export default function Home() {
             Matthew Slater
           </h1>
           <p className="mb-12 text-lg text-gray-500 dark:text-gray-400 leading-relaxed">
-            Loading ...
+            Loading ... (preview test)
           </p>
           <div id="contact">
             <SocialLinks />

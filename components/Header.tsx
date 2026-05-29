@@ -24,12 +24,6 @@ export function Header({ showPaymentDemos = true }: HeaderProps) {
               Payment Demos
             </Link>
           )}
-          <Link
-            href="/#contact"
-            className="text-xs text-gray-400 dark:text-gray-500 transition-colors duration-200 hover:text-gray-900 dark:hover:text-white"
-          >
-            Contact
-          </Link>
           <ThemeToggle />
         </nav>
       </div>

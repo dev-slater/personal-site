@@ -11,11 +11,11 @@ const geist = Geist({
 
 export const metadata: Metadata = {
   title: "Matthew Slater",
-  description: "GTM at Tempo",
+  description: "Loading ...",
   metadataBase: new URL("https://matthewslater.xyz"),
   openGraph: {
     title: "Matthew Slater",
-    description: "GTM at Tempo",
+    description: "Loading ...",
     url: "https://matthewslater.xyz",
     siteName: "Matthew Slater",
     locale: "en_US",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary",
     title: "Matthew Slater",
-    description: "GTM at Tempo",
+    description: "Loading ...",
     creator: "@slaterm100",
   },
 };

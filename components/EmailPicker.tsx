@@ -4,7 +4,6 @@ import { useState, useRef, useEffect } from "react";
 
 const emails = [
   { label: "Personal", href: "mailto:slaterm100@gmail.com" },
-  { label: "Business", href: "mailto:matthew@tempo.xyz" },
 ];
 
 export function EmailPicker({ className }: { className?: string }) {
